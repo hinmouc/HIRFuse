@@ -32,7 +32,7 @@ python train.py
 
 **1. Pretrained models**
 
-Pretrained models are available in [checkpoint](https://drive.google.com/file/d/1ZWsoy-l1EK__1ExB64cWfKaVE2p-mOE8/view?usp=drive_link).
+Pretrained models are available in [checkpoint](https://drive.google.com/drive/folders/1l1R5kc_Vr2u_WYqnZYrvIMFn9Ov2JE0m?usp=sharing).
 
 **2. Test cases**
 
@@ -56,5 +56,8 @@ If this work is helpful to you, please cite it as:
   author={Hua, Dingli and Chen, Qingmao and Wu, Zhiliang and Zuo, Yifan and Fang, Yuming},
   journal={IEEE Transactions on Multimedia},
   year={2026},
+  volume={28},
+  number={},
+  pages={13095-13106}
 }
 ```

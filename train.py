@@ -100,7 +100,7 @@ class Trainer:
 
                 loss.backward()
                 self._step_optimizers(self.phase)
-                self._step_schedulers(self.phase)
+            self._step_schedulers(self.phase)
 
             if epoch == self.num_epochs - 1:
                 self.save_checkpoint()

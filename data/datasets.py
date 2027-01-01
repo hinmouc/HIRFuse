@@ -28,10 +28,10 @@ class VIRDataset(Dataset):
         ir_image = Image.fromarray((ir_image * 255).astype(np.uint8))
         vi_image_y = Image.fromarray((vi_image_y * 255).astype(np.uint8))
 
-        if self.transform:
-            ir_image = self.transform(ir_image)
-            vi_image_y = self.transform(vi_image_y)
-        return vi_image_y, ir_image
+        paired = Image.merge("RGB", (vi_image_y, ir_image, vi_image_y))
+        paired = self.transform(paired)
+
+        return paired[0:1], paired[1:2]
 
     def load_image(self,file, color_mode='RGB'):
         with Image.open(file) as img:

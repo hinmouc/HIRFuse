@@ -28,7 +28,7 @@ def eval(model, path_ir, path_vi, save_path):
             if isinstance(module, Heat2D):
                 module.infer_mode = True
 
-    model.eval()  # 设置模型为评估模式
+    model.eval()
     enable_heat2d_infer_mode(model)
     with torch.no_grad():
         for imgname in tqdm(os.listdir(path_ir)):
