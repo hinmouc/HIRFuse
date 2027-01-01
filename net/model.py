@@ -13,7 +13,6 @@ import torch.utils.checkpoint as checkpoint
 from timm.models.layers import DropPath, to_2tuple, trunc_normal_
 from einops import rearrange, repeat
 
-#忽略警告
 import warnings
 warnings.filterwarnings("ignore")
 
